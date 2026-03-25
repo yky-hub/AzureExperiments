@@ -1,0 +1,13 @@
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\AzureExperiments.exe
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\publish\web.config
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\appsettings.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\publish\appsettings.Development.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\publish\appsettings.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\publish\AzureExperiments.deps.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\publish\AzureExperiments.runtimeconfig.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\publish\AzureExperiments.staticwebassets.endpoints.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\AzureExperiments.dll
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\AzureExperiments.deps.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\AzureExperiments.runtimeconfig.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\bin\Release\net10.0\publish\AzureExperiments.pdb

@@ -1,0 +1,9 @@
+{
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ],
+    "appService.defaultWebAppToDeploy": "/subscriptions/88e5569c-1b9b-4e35-b2aa-6e7426235a77/resourceGroups/rg-yky/providers/Microsoft.Web/sites/yky",
+    "appService.deploySubpath": "publish",
+    "azureAutomation.directory.basePath": "c:\\Users\\Yadavendra.1.Yadav"
+}

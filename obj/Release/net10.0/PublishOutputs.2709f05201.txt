@@ -1,0 +1,7 @@
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\publish\AzureExperiments.exe
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\publish\appsettings.Development.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\publish\appsettings.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\publish\AzureExperiments.dll
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\publish\AzureExperiments.deps.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\publish\AzureExperiments.runtimeconfig.json
+C:\Users\Yadavendra.1.Yadav\cs-experiments\AzureExperiments\publish\AzureExperiments.pdb
